@@ -1,4 +1,4 @@
-mport pandas as pd
+import pandas as pd
 import streamlit as st
 st.title("Student Performance Analysis")
 df=pd.read_csv("Analysis.csv")
@@ -63,4 +63,5 @@ elif option == "Summary":
     st.write(df.describe())
 
 elif option == "Visualizations":
+
     st.bar_chart(df["department"].value_counts())
